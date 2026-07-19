@@ -1,0 +1,14 @@
+{
+  "name": "Scrim-s03mgbp",
+  "description": "https://scrimba.com/javascript-deep-dive-c0a/~031/s0vh6f0dh5/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
